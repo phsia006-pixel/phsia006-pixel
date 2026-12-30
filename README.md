@@ -1,4 +1,4 @@
-![Peter Hsia · Electrical Engineering · UC Riverside](header.svg)
+![Peter Hsia · Electrical Engineering · UC Riverside](header.svg?v=f22bca4)
 
 I'm an electrical engineering senior at **UC Riverside**. I design circuits and write firmware for devices that have to work with limited power or memory. Right now, I’m working on a solar and wind charger and studying how to detect changes in industrial machines by listening to them.
 
