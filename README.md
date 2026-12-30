@@ -9,16 +9,16 @@ I'm an electrical engineering senior at **UC Riverside**. I design circuits and 
 ### AeroHelio · Solar and wind charging
 *Senior design at UC Riverside*
 
-AeroHelio is a **portable off-grid charging system** that combines a sun-tracking solar panel, a wind turbine and a backup battery. Our goal is to keep a phone charging steadily over USB-C as weather conditions change. The system uses renewable power first, stores surplus energy and draws from the battery when sunlight or wind falls short.
+AeroHelio is a **portable off-grid charging system** that combines a sun-tracking solar panel, a wind turbine and battery storage. Our goal is to keep devices charging reliably as sunlight and wind change. The system uses renewable power first, stores surplus energy and draws on the backup battery when demand exceeds generation.
 
-I co-designed the **solid-state power distribution system** and designed the battery charging circuit around a programmable buck-boost regulator. I’m now refining the **charging algorithm** that adjusts the backup battery’s charging current based on how much power remains after supplying the phone. I’m also improving how we estimate the phone’s time to full charge as its charging power varies.
+I designed the **solid-state power distribution system** and the **battery charging circuit**, which uses a programmable buck-boost regulator. I’m developing the **charging algorithm** to direct surplus power to the backup battery and update the connected device’s estimated time to full charge as power availability changes.
 
 ### TinyML · REMIND Lab
 *Fault detection under changing operating conditions*
 
-A change in motor speed can alter a healthy machine’s vibration enough to trigger a false alarm. Our research focuses on **reliable fault diagnosis under distribution shift**. We want small embedded devices to distinguish changes in operating conditions from developing faults without having to retrain the entire neural network.
+Our goal is to **maintain fault classification accuracy under distribution shift** on devices with limited memory and power. Changes in motor speed or load can alter a machine’s vibration and sound even when its health stays the same. We study how to recognize these shifts and decide when to adjust predictions without retraining the entire network.
 
-I evaluated how **L1 and Taylor pruning** affected model size, accuracy and inference time. I then completed a nine-step study using **hyperdimensional computing** to detect shifts in bearing vibration and machine audio. I’m now developing a lightweight model that compares incoming signals with reference patterns to decide when to adjust the fault classifier’s predictions.
+I evaluated **L1 and Taylor pruning** and completed a nine-step study of bearing vibration and machine audio using **hyperdimensional computing**. With **Professor Fatemeh (Maral) Asgarinejad**, I’m developing a lightweight model that detects shifts in short segments of sensor data. We’re also exploring whether **PIONEER**, a method she co-developed, can reduce the size of the hypervectors through learned projections while preserving classification accuracy.
 
 **Manuscript in preparation** · *Robust TinyML Fault Diagnosis Under Real-World Distribution Shifts*
 
