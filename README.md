@@ -9,17 +9,16 @@ I'm an electrical engineering senior at **UC Riverside**. I design circuits and 
 ### AeroHelio · Solar and wind charging
 *Senior design at UC Riverside*
 
-Our goal is to **keep a phone charging over USB-C as sunlight and wind change**. We’re designing the charger to use solar and wind power first, store surplus energy in a backup battery and draw from it when the phone needs more power than the panel and turbine can supply.
+We’re refining **AeroHelio’s charging algorithm** to keep a phone charging over USB-C as sunlight and wind change. The algorithm gives the phone priority, uses surplus solar and wind power to charge the backup battery and draws from the battery when generation falls short.
 
-I work on power distribution and battery charging. I’m using INA226 voltage and current measurements to control the backup battery’s charging current through an ESP32-S3. I also built a local Wi-Fi link that sends the iPhone’s battery percentage to the ESP32-S3. I’m combining those updates with measured charging power to estimate how long the phone will take to charge.
-
+I helped design the power distribution circuit and built the Wi-Fi link that sends an iPhone’s battery percentage to the ESP32-S3. We use INA226 voltage and current readings to calculate how much power is available. I’m refining the charging-time estimate so it updates as the power reaching the phone and its battery percentage change.
 
 ### TinyML · REMIND Lab
 *Fault detection under changing operating conditions*
 
-A healthy bearing can sound different when a motor speeds up. Our goal is to **help a small embedded device distinguish a change in operating conditions from a developing fault**. We’re exploring when the device should adapt its classifier and how to do that within tight memory and power limits without retraining the whole network.
+We’re developing **a lightweight model that decides when to adjust a fault classifier’s predictions**. It compares incoming signals with reference patterns to recognize changes in operating conditions, such as a motor changing speed. Our goal is to keep fault detection accurate on a small embedded device without retraining the entire network.
 
-I compared how L1 and Taylor pruning affect model size, accuracy and inference time. Now I’m testing how quickly we can detect shifts in bearing vibration and machine audio using hyperdimensional computing. I track both detection delay and false alarms to see when the model’s warning is worth acting on.
+I compared how L1 and Taylor pruning affected model size, accuracy and inference time, then completed a nine-step study of bearing vibration and machine audio using hyperdimensional computing. We found that even when we couldn’t accurately reconstruct the original waveform, the recovered features still helped us identify how the signal had changed.
 
 **Manuscript in preparation** · *Robust TinyML Fault Diagnosis Under Real-World Distribution Shifts*
 
