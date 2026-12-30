@@ -2,7 +2,7 @@
 
 I'm an electrical engineering senior at **UC Riverside**. I design circuits and write firmware for devices that have to work with limited power or memory. My interests include power electronics, embedded systems and machine learning for industrial monitoring.
 
-**Email** · [peter.hsia@email.ucr.edu](mailto:peter.hsia@email.ucr.edu)
+**Project and manuscript inquiries** · `hsiapeter6@gmail.com`
 
 ## Current work
 
@@ -13,7 +13,6 @@ Our goal is to **keep a phone charging over USB-C as sunlight and wind change**.
 
 I work on power distribution and battery charging. I’m using INA226 voltage and current measurements to control the backup battery’s charging current through an ESP32-S3. I also built a local Wi-Fi link that sends the iPhone’s battery percentage to the ESP32-S3. I’m combining those updates with measured charging power to estimate how long the phone will take to charge.
 
-[Contact me about the AeroHelio design and project report](mailto:peter.hsia@email.ucr.edu?subject=AeroHelio%20senior%20design%20project)
 
 ### TinyML · REMIND Lab
 *Fault detection under changing operating conditions*
@@ -22,8 +21,7 @@ A healthy bearing can sound different when a motor speeds up. Our goal is to **h
 
 I compared how L1 and Taylor pruning affect model size, accuracy and inference time. Now I’m testing how quickly we can detect shifts in bearing vibration and machine audio using hyperdimensional computing. I track both detection delay and false alarms to see when the model’s warning is worth acting on.
 
-**Manuscript in preparation** · *Robust TinyML Fault Diagnosis Under Real-World Distribution Shifts*  
-[Contact me about the manuscript](mailto:peter.hsia@email.ucr.edu?subject=TinyML%20research%20manuscript)
+**Manuscript in preparation** · *Robust TinyML Fault Diagnosis Under Real-World Distribution Shifts*
 
 ### Integrated circuit layout · Independent work
 
