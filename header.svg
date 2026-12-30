@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 212" width="1100" height="212" role="img" aria-labelledby="title desc"><title id="title">Peter Hsia • Electrical Engineering</title><desc id="desc">Decorative circuit layout</desc>
+<defs><linearGradient id="bg" x2="1" y2="0.2"><stop stop-color="#0a1c33"/><stop offset="1" stop-color="#103854"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#94cee0" opacity=".29"/></pattern></defs><rect width="1100" height="212" rx="10" fill="url(#bg)"/><rect x="530" width="560" height="212" fill="url(#grid)"/>
+<text x="44" y="45" font-family="Consolas, Liberation Mono, monospace" text-anchor="start" font-weight="700" letter-spacing="2" font-size="17" fill="#61e2cf">UC RIVERSIDE</text>
+<text x="41" y="117" font-family="Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="700" letter-spacing="-2" font-size="68" fill="#f5fbff">Peter Hsia</text>
+<text x="44" y="169" font-family="Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="400" letter-spacing="0" font-size="28" fill="#d4e4f5">Electrical Engineering</text>
+<path d="M630 11h72l25 25H800 M920 36H987l25 -25H1060" stroke="#61e2cf" stroke-width="2" fill="none"/>
+<circle cx="630" cy="11" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<circle cx="1060" cy="11" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<path d="M642 30h65l20 20H800 M920 50H982l20 -20H1046" stroke="#68a9d5" stroke-width="2" fill="none"/>
+<circle cx="642" cy="30" r="4" fill="#10324b" stroke="#68a9d5" stroke-width="2"/>
+<circle cx="1046" cy="30" r="4" fill="#10324b" stroke="#68a9d5" stroke-width="2"/>
+<path d="M654 49h58l15 15H800 M920 64H977l15 -15H1032" stroke="#4782a6" stroke-width="2" fill="none"/>
+<circle cx="654" cy="49" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<circle cx="1032" cy="49" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<path d="M666 68h51l10 10H800 M920 78H972l10 -10H1060" stroke="#ffca74" stroke-width="2" fill="none"/>
+<circle cx="666" cy="68" r="4" fill="#10324b" stroke="#ffca74" stroke-width="2"/>
+<circle cx="1060" cy="68" r="4" fill="#10324b" stroke="#ffca74" stroke-width="2"/>
+<path d="M630 87h92l5 5H800 M920 92H967l5 -5H1046" stroke="#4782a6" stroke-width="2" fill="none"/>
+<circle cx="630" cy="87" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<circle cx="1046" cy="87" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<path d="M642 106h85l0 0H800 M920 106H962l0 0H1032" stroke="#61e2cf" stroke-width="2" fill="none"/>
+<circle cx="642" cy="106" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<circle cx="1032" cy="106" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<path d="M654 125h68l5 -5H800 M920 120H967l5 5H1060" stroke="#68a9d5" stroke-width="2" fill="none"/>
+<circle cx="654" cy="125" r="4" fill="#10324b" stroke="#68a9d5" stroke-width="2"/>
+<circle cx="1060" cy="125" r="4" fill="#10324b" stroke="#68a9d5" stroke-width="2"/>
+<path d="M666 144h51l10 -10H800 M920 134H972l10 10H1046" stroke="#4782a6" stroke-width="2" fill="none"/>
+<circle cx="666" cy="144" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<circle cx="1046" cy="144" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<path d="M630 163h82l15 -15H800 M920 148H977l15 15H1032" stroke="#ffca74" stroke-width="2" fill="none"/>
+<circle cx="630" cy="163" r="4" fill="#10324b" stroke="#ffca74" stroke-width="2"/>
+<circle cx="1032" cy="163" r="4" fill="#10324b" stroke="#ffca74" stroke-width="2"/>
+<path d="M642 182h65l20 -20H800 M920 162H982l20 20H1060" stroke="#4782a6" stroke-width="2" fill="none"/>
+<circle cx="642" cy="182" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<circle cx="1060" cy="182" r="4" fill="#10324b" stroke="#4782a6" stroke-width="2"/>
+<path d="M654 201h48l25 -25H800 M920 176H987l25 25H1046" stroke="#61e2cf" stroke-width="2" fill="none"/>
+<circle cx="654" cy="201" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<circle cx="1046" cy="201" r="4" fill="#10324b" stroke="#61e2cf" stroke-width="2"/>
+<path d="M804 0L804 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M818 0L818 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M832 0L832 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M846 0L846 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M860 0L860 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M874 0L874 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M888 0L888 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M902 0L902 212" stroke="#4782a6" stroke-width="2"/>
+<path d="M916 0L916 212" stroke="#4782a6" stroke-width="2"/>
+<rect x="782" y="24" width="156" height="164" rx="14" stroke="#79cbd5" stroke-width="2" fill="#0d243e"/><rect x="795" y="37" width="130" height="138" rx="8" stroke="#375873" stroke-width="2" fill="#102e49"/><circle cx="808" cy="50" r="4" fill="#ffca74"/>
+<path d="M808 108H821L831 87L844 141L862 66L878 122L887 108H912" stroke="#61e2cf" stroke-width="4" stroke-linejoin="round" fill="none"/>
+</svg>
